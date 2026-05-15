@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="robots" content="noindex,follow" />
+  <title>Nemoclaw, Local AI Operations Platform</title>
+  <meta name="description" content="Nemoclaw is a local-first AI operations platform for worker routing, approval gates, memory management, health monitoring, and operator controls." />
+  <link rel="icon" href="./favicon.svg" />
+  <link rel="stylesheet" href="./portfolio.css" />
+</head>
+<body>
+
+  <nav class="pf-nav" aria-label="Portfolio navigation">
+    <a class="pf-nav-brand" href="./index.html">
+      <span class="pf-brand-mark" aria-hidden="true"></span>Nemoclaw
+    </a>
+    <div class="pf-nav-links">
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#demo">Demo</a>
+      <a href="#gallery">Screenshots</a>
+      <a href="#built">What I built</a>
+      <a href="#stack">Stack</a>
+    </div>
+  </nav>
+
+  <main class="pf-shell">
+
+    <!-- ─────────────────────────────────────────────────── HERO ─── -->
+    <header class="pf-hero">
+      <div class="pf-eyebrow">Case study</div>
+      <h1>
+        Nemoclaw,<br />
+        <span class="pf-accent">Local AI Operations Platform</span>
+      </h1>
+      <p class="pf-lede">
+        A local-first operating layer for AI workflows. Workers run on the operator's own hardware,
+        decisions pass through approval gates, and every action lands in an auditable proof trail
+        before it touches a real system.
+      </p>
+      <div class="pf-badges" aria-label="Positioning">
+        <span class="pf-badge">Local-first AI</span>
+        <span class="pf-badge">Human-approved automation</span>
+        <span class="pf-badge">Worker routing</span>
+      </div>
+    </header>
+
+    <!-- ────────────────────────────────────────────────── PROBLEM ─── -->
+    <section class="pf-section" id="problem">
+      <div class="pf-section-head">
+        <div class="pf-section-kicker">Problem</div>
+        <h2>AI workflows are not ready for real business operations by default.</h2>
+      </div>
+      <div class="pf-prose-card">
+        <p>
+          Most AI tooling assumes a trusted model in a trusted cloud, fired off by a single user.
+          Real operations need more than that. They need control over which provider answers a
+          request, visibility into worker health, an approval gate before an automated action
+          touches a real system, a memory layer that an operator can curate, and a proof trail
+          that says what actually happened.
+        </p>
+        <p>
+          Without those controls, AI work is hard to trust, hard to recover when something goes
+          wrong, and hard to defend after the fact. That gap, between a model that can do the
+          work and an operator who can actually deploy it, is the gap Nemoclaw was built to close.
+        </p>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────────── SOLUTION ─── -->
+    <section class="pf-section" id="solution">
+      <div class="pf-section-head">
+        <div class="pf-section-kicker">Solution</div>
+        <h2>One command center for AI workers, routing, memory, approvals, and proof.</h2>
+      </div>
+      <div class="pf-prose-card">
+        <p>
+          Nemoclaw gives an operator a single console for the whole AI surface: a chat and voice
+          interface for everyday work, a routing layer that scores workers and picks the right
+          provider, an approval queue that holds high-impact actions until a human signs off, a
+          memory workbench for facts and review queues, and a health and readiness surface that
+          shows whether the system is safe to act right now.
+        </p>
+        <p>
+          The default posture is local. Models can run on Ollama with Gemma so the platform keeps
+          working without an outbound network. Cloud providers are available when the operator
+          opts in, with circuit-breaker visibility and provider posture tracked at all times.
+        </p>
+      </div>
+    </section>
+
+    <!-- ──────────────────────────────────────────── DEMO VIDEO ─── -->
+    <section class="pf-section" id="demo">
+      <div class="pf-demo">
+        <div class="pf-section-kicker">Demo</div>
+        <h2>Nemoclaw walkthrough</h2>
+        <div class="pf-demo-player">
+          <video
+            class="pf-demo-video"
+            src="./media/nemoclaw-demo.mov"
+            controls
+            preload="metadata"
+            playsinline
+          >
+            Your browser does not support embedded video. You can
+            <a href="./media/nemoclaw-demo.mov">download the demo</a> instead.
+          </video>
+        </div>
+        <p class="pf-demo-caption">A short walkthrough showing Nemoclaw’s local-first AI operations interface, command center, routing views, worker health, approvals, and memory governance.</p>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────── GALLERY ─── -->
+    <section class="pf-section" id="gallery">
+      <div class="pf-section-head">
+        <div class="pf-section-kicker">Screens</div>
+        <h2>The operator surface, end to end.</h2>
+        <p>Selected views from the live console. Captions describe what each surface is responsible for.</p>
+      </div>
+
+      <div class="pf-gallery">
+
+        <figure class="pf-shot">
+          <div class="pf-shot-frame">
+            <img src="./screenshots/command-center.png" alt="Nemoclaw Command Center showing trust, autonomy, route quality, and worker scoring dashboard" />
+          </div>
+          <figcaption>
+            <span class="pf-shot-title">Command Center</span>
+            <span class="pf-shot-note">Trust, autonomy, route quality, and worker scoring at a glance.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="pf-shot">
+          <div class="pf-shot-frame">
+            <img src="./screenshots/app-mode.png" alt="Nemoclaw App Mode with operator-facing chat and voice interface" />
+          </div>
+          <figcaption>
+            <span class="pf-shot-title">App Mode</span>
+            <span class="pf-shot-note">Clean operator-facing chat and voice interface for everyday work.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="pf-shot">
+          <div class="pf-shot-frame">
+            <img src="./screenshots/dashboard-wall.png" alt="Nemoclaw Dashboard Wall showing live health and readiness overview across the platform" />
+          </div>
+          <figcaption>
+            <span class="pf-shot-title">Dashboard Wall</span>
+            <span class="pf-shot-note">Live health and readiness overview across the whole platform.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="pf-shot">
+          <div class="pf-shot-frame">
+            <img src="./screenshots/provider-routing.png" alt="Nemoclaw Provider Routing showing local provider posture and circuit breaker visibility" />
+          </div>
+          <figcaption>
+            <span class="pf-shot-title">Provider Routing</span>
+            <span class="pf-shot-note">Local provider posture and circuit breaker visibility per provider.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="pf-shot">
+          <div class="pf-shot-frame">
+            <img src="./screenshots/worker-health.png" alt="Nemoclaw Worker Health showing fleet status and Ollama readiness" />
+          </div>
+          <figcaption>
+            <span class="pf-shot-title">Worker Health</span>
+            <span class="pf-shot-note">Worker fleet status and Ollama readiness, surfaced before dispatch.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="pf-shot">
+          <div class="pf-shot-frame">
+            <img src="./screenshots/approvals.png" alt="Nemoclaw Approvals showing safety gates for operator review before high-impact actions" />
+          </div>
+          <figcaption>
+            <span class="pf-shot-title">Approvals</span>
+            <span class="pf-shot-note">Safety gates for operator review before high-impact actions execute.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="pf-shot">
+          <div class="pf-shot-frame">
+            <img src="./screenshots/memory-workbench.png" alt="Nemoclaw Memory Workbench showing memory health, facts, and review queue" />
+          </div>
+          <figcaption>
+            <span class="pf-shot-title">Memory Workbench</span>
+            <span class="pf-shot-note">Memory health, facts, and review queue, curated by the operator.</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── WHAT I BUILT ─── -->
+    <section class="pf-section" id="built">
+      <div class="pf-section-head">
+        <div class="pf-section-kicker">What I built</div>
+        <h2>The pieces that make the platform safe to operate.</h2>
+      </div>
+      <div class="pf-feature-grid">
+
+        <article class="pf-feature">
+          <span class="pf-feature-tag">Surface</span>
+          <h3>Operator UI</h3>
+          <p>Chat, voice, command center, and operator pages built as a cohesive dark UI for real day-to-day use.</p>
+        </article>
+
+        <article class="pf-feature">
+          <span class="pf-feature-tag">Routing</span>
+          <h3>Worker scoring</h3>
+          <p>Workers are scored on health, route quality, and recent outcomes so the right one gets the work.</p>
+        </article>
+
+        <article class="pf-feature">
+          <span class="pf-feature-tag">Safety</span>
+          <h3>Approval gates</h3>
+          <p>High-impact actions land in an approval queue and wait for an operator decision before they execute.</p>
+        </article>
+
+        <article class="pf-feature">
+          <span class="pf-feature-tag">Routing</span>
+          <h3>Provider routing</h3>
+          <p>Local Ollama by default, optional cloud providers, with circuit-breaker visibility and posture tracking.</p>
+        </article>
+
+        <article class="pf-feature">
+          <span class="pf-feature-tag">Memory</span>
+          <h3>Memory workbench</h3>
+          <p>Facts, review queues, and memory health surfaces so an operator can curate what the system remembers.</p>
+        </article>
+
+        <article class="pf-feature">
+          <span class="pf-feature-tag">Observability</span>
+          <h3>Health dashboards</h3>
+          <p>Live readiness, provider health, worker fleet, and integrity reporting from a single dashboard wall.</p>
+        </article>
+
+        <article class="pf-feature">
+          <span class="pf-feature-tag">Trust</span>
+          <h3>Proof and readiness surfaces</h3>
+          <p>Proof reports, readiness gates, and a recovery layer so an operator can trust the system before acting.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────── TECH STACK ─── -->
+    <section class="pf-section" id="stack">
+      <div class="pf-section-head">
+        <div class="pf-section-kicker">Tech stack</div>
+        <h2>Local-first, plain-platform, no heavy framework lock-in.</h2>
+      </div>
+      <div class="pf-chips">
+        <span class="pf-chip">Node.js</span>
+        <span class="pf-chip">JavaScript</span>
+        <span class="pf-chip">Browser UI</span>
+        <span class="pf-chip">Ollama</span>
+        <span class="pf-chip">Gemma local model</span>
+        <span class="pf-chip">Claude Code assisted development</span>
+        <span class="pf-chip">Local-first architecture</span>
+        <span class="pf-chip">Health and readiness endpoints</span>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── PROOF POINTS ─── -->
+    <section class="pf-section" id="proof">
+      <div class="pf-section-head">
+        <div class="pf-section-kicker">Proof points</div>
+        <h2>The controls that make the platform defensible.</h2>
+      </div>
+      <div class="pf-proof">
+
+        <div class="pf-proof-item">
+          <span class="pf-proof-marker" aria-hidden="true"></span>
+          <span class="pf-proof-title">Local model routing</span>
+          <span class="pf-proof-note">Workloads route to local providers by default and stay on the operator's hardware.</span>
+        </div>
+
+        <div class="pf-proof-item">
+          <span class="pf-proof-marker" aria-hidden="true"></span>
+          <span class="pf-proof-title">Approval-gated autonomy</span>
+          <span class="pf-proof-note">Autonomy levels are explicit and high-impact actions wait for human approval.</span>
+        </div>
+
+        <div class="pf-proof-item">
+          <span class="pf-proof-marker" aria-hidden="true"></span>
+          <span class="pf-proof-title">Worker health tracking</span>
+          <span class="pf-proof-note">Worker fleet status is monitored continuously and unhealthy workers stop receiving work.</span>
+        </div>
+
+        <div class="pf-proof-item">
+          <span class="pf-proof-marker" aria-hidden="true"></span>
+          <span class="pf-proof-title">Memory health tracking</span>
+          <span class="pf-proof-note">Facts, sessions, and review queues are observable and curated, not opaque.</span>
+        </div>
+
+        <div class="pf-proof-item">
+          <span class="pf-proof-marker" aria-hidden="true"></span>
+          <span class="pf-proof-title">Route quality scoring</span>
+          <span class="pf-proof-note">Routes are scored on outcomes so the system improves the dispatch decisions it makes over time.</span>
+        </div>
+
+        <div class="pf-proof-item">
+          <span class="pf-proof-marker" aria-hidden="true"></span>
+          <span class="pf-proof-title">System readiness surfaces</span>
+          <span class="pf-proof-note">Readiness, health, and proof endpoints answer a single question: is this safe to act on right now.</span>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="pf-footer">
+      <span><span class="pf-dot" aria-hidden="true"></span>Nemoclaw, Local AI Operations Platform</span>
+      <span>Built by Seth Leopold</span>
+    </footer>
+
+  </main>
+
+</body>
+</html>
