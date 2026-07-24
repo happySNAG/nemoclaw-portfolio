@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Editor and temporary files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.tmp
+*.bak
+
+# Archives and packets — source material, not published output
+*.zip
+*.tar
+*.tar.gz
+*_Refresh/
+packet/
+
+# Environment and secrets — must never be committed
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+credentials.json
+
+# Data and artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+node_modules/
+dist/
+build/
+.cache/
+__pycache__/
+*.pyc
