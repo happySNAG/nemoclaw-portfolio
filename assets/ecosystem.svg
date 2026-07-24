@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 840" width="1400" height="840" role="img" aria-label="NemoClaw ecosystem diagram: NemoClaw is the umbrella identity above four independent public showcases — Skippy, Polis, World, and Crate — which share a common engineering foundation of evidence, provenance, consent, governance, explicit uncertainty, human control, and safe execution.">
+  <title>The NemoClaw ecosystem</title>
+
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070C16"/>
+      <stop offset="1" stop-color="#0A1322"/>
+    </linearGradient>
+    <linearGradient id="umbrella" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12203A"/>
+      <stop offset="1" stop-color="#0D1729"/>
+    </linearGradient>
+    <linearGradient id="drule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6EA8FE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6EA8FE" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#6EA8FE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="840" fill="url(#dbg)"/>
+
+  <!-- umbrella -->
+  <rect x="430" y="60" width="540" height="112" rx="14" fill="url(#umbrella)" stroke="#27436E" stroke-width="1.5"/>
+  <text x="700" y="108" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="0.6" fill="#EAF1FB">NemoClaw</text>
+  <text x="700" y="141" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#8FA6C8">Trustworthy systems and human authority</text>
+
+  <!-- connectors -->
+  <g stroke="#2C4C7C" stroke-width="1.6" fill="none">
+    <path d="M700 172 L700 236"/>
+    <path d="M220 236 L1180 236"/>
+    <path d="M220 236 L220 292"/>
+    <path d="M540 236 L540 292"/>
+    <path d="M860 236 L860 292"/>
+    <path d="M1180 236 L1180 292"/>
+  </g>
+  <circle cx="700" cy="236" r="4" fill="#6EA8FE"/>
+
+  <!-- project cards -->
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <!-- Skippy -->
+    <rect x="80" y="292" width="280" height="168" rx="12" fill="#0C1526" stroke="#1F3355" stroke-width="1.5"/>
+    <rect x="80" y="292" width="280" height="3" rx="1.5" fill="#7C6CF0"/>
+    <text x="112" y="345" font-size="27" font-weight="600" fill="#EAF1FB">Skippy</text>
+    <text x="112" y="378" font-size="16" fill="#7C6CF0">Human-centered personal AI</text>
+    <text x="112" y="410" font-size="15" fill="#8FA6C8">Trust, consent, and privacy</text>
+    <text x="112" y="433" font-size="15" fill="#8FA6C8">applied to personal context</text>
+
+    <!-- Polis -->
+    <rect x="400" y="292" width="280" height="168" rx="12" fill="#0C1526" stroke="#1F3355" stroke-width="1.5"/>
+    <rect x="400" y="292" width="280" height="3" rx="1.5" fill="#3FA37F"/>
+    <text x="432" y="345" font-size="27" font-weight="600" fill="#EAF1FB">Polis</text>
+    <text x="432" y="378" font-size="16" fill="#3FA37F">Governed civic intelligence</text>
+    <text x="432" y="410" font-size="15" fill="#8FA6C8">Provenance and governance</text>
+    <text x="432" y="433" font-size="15" fill="#8FA6C8">applied to public information</text>
+
+    <!-- World -->
+    <rect x="720" y="292" width="280" height="168" rx="12" fill="#0C1526" stroke="#1F3355" stroke-width="1.5"/>
+    <rect x="720" y="292" width="280" height="3" rx="1.5" fill="#6EA8FE"/>
+    <text x="752" y="345" font-size="27" font-weight="600" fill="#EAF1FB">World</text>
+    <text x="752" y="378" font-size="16" fill="#6EA8FE">Source-grounded knowledge</text>
+    <text x="752" y="410" font-size="15" fill="#8FA6C8">Evidence and temporal reasoning</text>
+    <text x="752" y="433" font-size="15" fill="#8FA6C8">applied to understanding</text>
+
+    <!-- Crate -->
+    <rect x="1040" y="292" width="280" height="168" rx="12" fill="#0C1526" stroke="#1F3355" stroke-width="1.5"/>
+    <rect x="1040" y="292" width="280" height="3" rx="1.5" fill="#C8912A"/>
+    <text x="1072" y="345" font-size="27" font-weight="600" fill="#EAF1FB">Crate</text>
+    <text x="1072" y="378" font-size="16" fill="#C8912A">Local-first stewardship</text>
+    <text x="1072" y="410" font-size="15" fill="#8FA6C8">Safety and preservation</text>
+    <text x="1072" y="433" font-size="15" fill="#8FA6C8">applied to irreplaceable files</text>
+  </g>
+
+  <!-- foundation -->
+  <rect x="350" y="490" width="700" height="1" fill="url(#drule)"/>
+  <text x="700" y="536" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2.4" fill="#5F769B">SHARED ENGINEERING FOUNDATION</text>
+
+  <rect x="80" y="566" width="1240" height="116" rx="14" fill="#0A1322" stroke="#1B2C4A" stroke-width="1.5"/>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#C3D3EA">
+    <rect x="112" y="602" width="150" height="42" rx="21" fill="#101D33" stroke="#25406B" stroke-width="1"/>
+    <text x="187" y="629" text-anchor="middle">Evidence</text>
+
+    <rect x="278" y="602" width="150" height="42" rx="21" fill="#101D33" stroke="#25406B" stroke-width="1"/>
+    <text x="353" y="629" text-anchor="middle">Provenance</text>
+
+    <rect x="444" y="602" width="150" height="42" rx="21" fill="#101D33" stroke="#25406B" stroke-width="1"/>
+    <text x="519" y="629" text-anchor="middle">Consent</text>
+
+    <rect x="610" y="602" width="150" height="42" rx="21" fill="#101D33" stroke="#25406B" stroke-width="1"/>
+    <text x="685" y="629" text-anchor="middle">Governance</text>
+
+    <rect x="776" y="602" width="150" height="42" rx="21" fill="#101D33" stroke="#25406B" stroke-width="1"/>
+    <text x="851" y="629" text-anchor="middle">Uncertainty</text>
+
+    <rect x="942" y="602" width="150" height="42" rx="21" fill="#101D33" stroke="#25406B" stroke-width="1"/>
+    <text x="1017" y="629" text-anchor="middle">Human control</text>
+
+    <rect x="1108" y="602" width="150" height="42" rx="21" fill="#101D33" stroke="#25406B" stroke-width="1"/>
+    <text x="1183" y="629" text-anchor="middle">Safe execution</text>
+  </g>
+
+  <text x="700" y="762" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#7B8FB2">A shared engineering philosophy — not a shared runtime.</text>
+  <text x="700" y="790" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#7B8FB2">Each project is built, versioned, and published independently.</text>
+</svg>

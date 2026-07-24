@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 540" width="1600" height="540" role="img" aria-label="NemoClaw — trustworthy AI and software systems for understanding, stewardship, and human decision-making">
+  <title>NemoClaw</title>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060B14"/>
+      <stop offset="0.55" stop-color="#0A1322"/>
+      <stop offset="1" stop-color="#070D1A"/>
+    </linearGradient>
+
+    <radialGradient id="surfaceLight" cx="0.5" cy="0" r="0.75">
+      <stop offset="0" stop-color="#8FC4FF" stop-opacity="0.20"/>
+      <stop offset="0.45" stop-color="#4E86D6" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#060B14" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#E4EEFC"/>
+      <stop offset="1" stop-color="#A9CBF6"/>
+    </linearGradient>
+
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6EA8FE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6EA8FE" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6EA8FE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="markArc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BBD9FF"/>
+      <stop offset="1" stop-color="#4C8AD6"/>
+    </linearGradient>
+
+    <radialGradient id="markGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6EA8FE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#6EA8FE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="540" fill="url(#bg)"/>
+  <rect width="1600" height="540" fill="url(#surfaceLight)"/>
+
+  <!-- constellation field -->
+  <g fill="#CFE2FF">
+    <circle cx="118" cy="78" r="1.6" opacity="0.55"/>
+    <circle cx="236" cy="152" r="1.1" opacity="0.35"/>
+    <circle cx="322" cy="64" r="2.0" opacity="0.42"/>
+    <circle cx="404" cy="196" r="1.2" opacity="0.28"/>
+    <circle cx="176" cy="268" r="1.4" opacity="0.30"/>
+    <circle cx="92"  cy="382" r="1.8" opacity="0.38"/>
+    <circle cx="268" cy="438" r="1.1" opacity="0.26"/>
+    <circle cx="420" cy="356" r="1.5" opacity="0.24"/>
+    <circle cx="540" cy="112" r="1.2" opacity="0.30"/>
+    <circle cx="660" cy="58"  r="1.6" opacity="0.34"/>
+    <circle cx="820" cy="42"  r="1.2" opacity="0.30"/>
+    <circle cx="948" cy="96"  r="1.7" opacity="0.36"/>
+    <circle cx="1078" cy="52" r="1.2" opacity="0.28"/>
+    <circle cx="1192" cy="140" r="1.9" opacity="0.40"/>
+    <circle cx="1296" cy="72" r="1.3" opacity="0.30"/>
+    <circle cx="1400" cy="188" r="1.5" opacity="0.34"/>
+    <circle cx="1502" cy="104" r="1.1" opacity="0.26"/>
+    <circle cx="1338" cy="300" r="1.7" opacity="0.32"/>
+    <circle cx="1466" cy="392" r="1.2" opacity="0.28"/>
+    <circle cx="1214" cy="428" r="1.5" opacity="0.30"/>
+    <circle cx="1082" cy="366" r="1.1" opacity="0.22"/>
+    <circle cx="1548" cy="268" r="1.4" opacity="0.30"/>
+    <circle cx="60"  cy="180" r="1.2" opacity="0.24"/>
+    <circle cx="520" cy="470" r="1.3" opacity="0.22"/>
+  </g>
+
+  <!-- faint constellation links -->
+  <g stroke="#6EA8FE" stroke-width="0.8" opacity="0.16" fill="none">
+    <path d="M118 78 L236 152 L322 64"/>
+    <path d="M1192 140 L1296 72 L1400 188"/>
+    <path d="M92 382 L176 268"/>
+    <path d="M1338 300 L1466 392"/>
+  </g>
+
+  <!-- mark: open claw / orbit -->
+  <g transform="translate(800 122)">
+    <circle cx="0" cy="0" r="66" fill="url(#markGlow)"/>
+    <path d="M 0 -42 A 42 42 0 1 1 -29.7 29.7" fill="none" stroke="url(#markArc)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 0 -26 A 26 26 0 1 0 18.4 18.4" fill="none" stroke="#4C8AD6" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="0" cy="0" r="5.5" fill="#BBD9FF"/>
+  </g>
+
+  <text x="800" y="266" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="88" font-weight="600" letter-spacing="1.5" fill="url(#wordmark)">NemoClaw</text>
+
+  <text x="800" y="326" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" letter-spacing="0.4" fill="#9DB4D6">Trustworthy AI and software systems for understanding, stewardship, and human decision-making.</text>
+
+  <rect x="350" y="378" width="900" height="1" fill="url(#rule)"/>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" letter-spacing="0.8">
+    <circle cx="502" cy="452" r="5" fill="#7C6CF0"/>
+    <text x="522" y="461" fill="#D8E4F5">Skippy</text>
+
+    <circle cx="681" cy="452" r="5" fill="#3FA37F"/>
+    <text x="701" y="461" fill="#D8E4F5">Polis</text>
+
+    <circle cx="837" cy="452" r="5" fill="#6EA8FE"/>
+    <text x="857" y="461" fill="#D8E4F5">World</text>
+
+    <circle cx="1017" cy="452" r="5" fill="#C8912A"/>
+    <text x="1037" y="461" fill="#D8E4F5">Crate</text>
+  </g>
+
+  <text x="800" y="506" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2.6" fill="#5F769B">PUBLIC PORTFOLIO SHOWCASES</text>
+</svg>
